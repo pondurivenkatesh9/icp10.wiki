@@ -10,7 +10,7 @@ SUSHMANTH MAKKENA
 
 CLASS ID : 18
 
-WIKI LINK : 
+WIKI LINK : https://github.com/sushmanthmakkena/icP-10/wiki/icP-10
 
 ***
 The purpose of this tutorial is to develop an android wear application on smart watch emulator and to create the Node JS mashup application and deploying it into Heroku.
