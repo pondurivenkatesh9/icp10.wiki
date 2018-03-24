@@ -36,22 +36,21 @@ Another Output:
 
 Heroku is a cloud stage as an administration (PaaS) supporting a few programming languages that is utilized as a web application arrangement model. Heroku is said to be a bilingual stage as it gives the engineer a chance to assemble, run and scale applications in a comparative way over every one of the dialects. The application is sent to the cloud by utilizing the command terminal.
 
+![](https://github.com/pondurivenkatesh9/icp10/blob/master/DOCUMENTATION/cmd%201.png)
 
 Successfully build for deploying on heroku
 
-
+![](https://github.com/pondurivenkatesh9/icp10/blob/master/DOCUMENTATION/cmd4.png)
 
 Node Js mashup with rest services-including the speech to text and alchamey API has been created for this application and deployed in to the Heroku cloud with public access. This mashup restservices performs the input from allowing the microphone and capture the data and this data will be given as input to get the alchamey sentimental analysis through alchamey API.
 
-Below are the screen shots for the analysis of the application:
+As soon as we run the code we are directed to the main activity page where we give input and get results.
 
-Output received :
+![](https://github.com/pondurivenkatesh9/icp10/blob/master/DOCUMENTATION/Screenshot%20(168).png)
 
+Screenshot which describes the sentiment analysis of good.
 
-
-Output received :
-
-
+![](https://github.com/pondurivenkatesh9/icp10/blob/master/DOCUMENTATION/result%202.png)
 
 Deployed application link
 
